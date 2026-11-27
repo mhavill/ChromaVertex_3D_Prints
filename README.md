@@ -11,3 +11,7 @@ Print Settings
 Build Instructions
 
 Issues
+
+* Brass insert holes need adjusting to ease assembly
+* Is it worth mking the tyres from TPU?
+* Angle mount the cameras to face forward slightly?
